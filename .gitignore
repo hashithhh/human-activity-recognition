@@ -1,0 +1,28 @@
+# Dataset
+data/
+processed/
+outputs/
+
+# Python virtual environments
+stad_env/
+stad_env_310/
+.venv/
+venv/
+
+# Model weights
+*.h5
+*.keras
+*.pth
+*.pt
+*.ckpt
+
+# Large archives
+*.zip
+*.rar
+*.7z
+
+# Videos
+*.mp4
+*.avi
+*.mov
+*.mkv
