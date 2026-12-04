@@ -26,3 +26,11 @@ venv/
 *.avi
 *.mov
 *.mkv
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Bundled third-party binaries (install 7-Zip or unrar instead)
+*.exe
+stad_project/tools/
