@@ -26,3 +26,12 @@ venv/
 *.avi
 *.mov
 *.mkv
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Windows binaries and help files
+*.exe
+*.dll
+*.chm
